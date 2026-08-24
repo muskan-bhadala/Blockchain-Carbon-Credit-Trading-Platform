@@ -1,0 +1,121 @@
+# =========================================================
+# CarbonChain - Blockchain Carbon Credit Trading Platform
+# =========================================================
+
+# -------------------------
+# Node.js
+# -------------------------
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.npm/
+
+# -------------------------
+# Environment variables
+# -------------------------
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.env
+
+# -------------------------
+# Hardhat
+# -------------------------
+artifacts/
+cache/
+coverage/
+typechain/
+types/
+
+# Hardhat ignition deployments
+ignition/deployments/
+
+# -------------------------
+# Solidity / Hardhat logs
+# -------------------------
+*.log
+
+# -------------------------
+# Frontend - Vite / React
+# -------------------------
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Frontend environment files
+frontend/.env
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+
+# -------------------------
+# Testing / Coverage
+# -------------------------
+coverage/
+.nyc_output/
+
+# -------------------------
+# Operating System
+# -------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# -------------------------
+# Windows
+# -------------------------
+ehthumbs.db
+*.stackdump
+
+# -------------------------
+# IDE / Editors
+# -------------------------
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+.idea/
+*.iml
+
+# -------------------------
+# Temporary files
+# -------------------------
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# -------------------------
+# Backup files
+# -------------------------
+*.bak
+*.backup
+*.old
+
+# -------------------------
+# Build / generated files
+# -------------------------
+*.tsbuildinfo
+
+# -------------------------
+# Hardhat generated files
+# -------------------------
+.solhintcache
+
+# -------------------------
+# OS / editor metadata
+# -------------------------
+.history/
+
+# -------------------------
+# Local blockchain data
+# -------------------------
+*.db
+*.sqlite
+*.sqlite3
